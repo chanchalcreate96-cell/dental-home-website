@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary": "#5f5e58", "background": "#f9f9ff", "outline": "#74777d", "surface-container-high": "#dee8ff", "on-primary-fixed": "#061d2f", "on-primary": "#ffffff", "on-tertiary-fixed": "#001d31", "surface-tint": "#4c6075", "tertiary-fixed-dim": "#93ccff", "on-secondary": "#ffffff", "surface-container-low": "#f0f3ff", "on-secondary-container": "#65645e", "on-tertiary": "#ffffff", "primary-fixed-dim": "#b3c9e0", "surface-container-highest": "#d8e3fb", "inverse-primary": "#b3c9e0", "inverse-on-surface": "#ecf1ff", "on-primary-fixed-variant": "#34495c", "on-surface-variant": "#43474c", "surface-variant": "#d8e3fb", "on-surface": "#111c2d", "on-secondary-fixed-variant": "#474741", "primary-fixed": "#cfe5fd", "secondary-fixed": "#e5e2da", "surface-container": "#e7eeff", "error": "#ba1a1a", "surface": "#f9f9ff", "tertiary": "#000f1d", "on-tertiary-container": "#2792d5", "surface-dim": "#cfdaf2", "on-background": "#111c2d", "tertiary-container": "#00263e", "on-tertiary-fixed-variant": "#004b73", "tertiary-fixed": "#cce5ff", "surface-bright": "#f9f9ff", "on-error": "#ffffff", "surface-container-lowest": "#ffffff", "error-container": "#ffdad6", "outline-variant": "#c3c7cd", "primary": "#000f1d", "secondary-fixed-dim": "#c9c6bf", "on-primary-container": "#788da3", "secondary-container": "#e5e2da", "on-error-container": "#93000a", "inverse-surface": "#263143", "primary-container": "#0f2537", "on-secondary-fixed": "#1c1c17" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "margin-mobile": "1.25rem", "gutter": "1.5rem", "gutter-mobile": "1rem", "margin": "3rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "space-md": "1rem", "space-xl": "2.5rem" }, "fontFamily": { "label-sm": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Playfair Display"], "label-lg": ["Plus Jakarta Sans"], "display-lg-mobile": ["Playfair Display"], "display-lg": ["Playfair Display"], "headline-lg": ["Playfair Display"], "headline-md": ["Playfair Display"], "body-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "editorial-italic": ["Playfair Display"], "body-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"] }, "fontSize": { "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "600" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "0em", "fontWeight": "500" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }], "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "500" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "500" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-sm": ["18px", { "lineHeight": "26px", "letterSpacing": "0.01em", "fontWeight": "600" }], "editorial-italic": ["20px", { "lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }] } } } }</script></head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm"><button aria-label="Menu" class="w-11 h-11 flex items-center justify-center text-primary active:scale-95 transition-transform"><span class="material-symbols-outlined text-[24px]">menu</span></button><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight leading-none">THE DENTAL HOME</span><span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary mt-0.5">By Dr. Soniya • Shyam Nagar</span></div></div><div class="flex items-center gap-space-xs"><a aria-label="Call Clinic" class="w-11 h-11 rounded-full bg-secondary-container flex items-center justify-center text-primary active:scale-95 transition-transform" href="tel:+919950055437"><span class="material-symbols-outlined text-[20px]">call</span></a><a aria-label="WhatsApp Doctor" class="w-11 h-11 rounded-full bg-primary-container text-on-primary flex items-center justify-center active:scale-95 transition-transform" href="https://wa.me/919950055437"><span class="material-symbols-outlined text-[20px]">chat</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center ml-1"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 bg-surface"><div class="flex flex-col w-full">
+<!-- Top Quick Contact Micro-Bar -->
+<section class="bg-secondary-container/60 px-margin-mobile py-2.5 flex items-center justify-between">
+<div class="flex items-center gap-1.5 min-w-0">
+<span class="material-symbols-outlined text-[16px] text-primary shrink-0">pin_drop</span>
+<span class="font-label-sm text-label-sm text-on-surface truncate">Shyam Nagar, Janpath, Jaipur</span>
+</div>
+<a class="shrink-0 flex items-center gap-1 bg-primary text-on-primary px-3 py-1 rounded-full text-label-sm font-label-sm shadow-sm active:scale-95 transition-transform" href="tel:+919950055437">
+<span class="material-symbols-outlined text-[14px]">call</span>
+<span>+91 99500 55437</span>
+</a>
+</section>
+<!-- Hero Section -->
+<section class="px-margin-mobile pt-6 pb-8 flex flex-col gap-5">
+<div class="flex flex-col gap-2.5">
+<div class="inline-flex items-center gap-2 self-start bg-secondary-container px-3 py-1 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary">Modern Dentistry in Jaipur</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight font-medium">
+        Your Smile Deserves the Best Care
+      </h1>
+<p class="font-body-md text-body-md text-secondary">
+        Experience gentle, state-of-the-art dental care designed around comfort, surgical precision, and patient well-being in an anxiety-free lounge setting.
+      </p>
+</div>
+<!-- CTA Group -->
+<div class="flex flex-col gap-2.5">
+<a class="w-full h-12 bg-primary text-on-primary rounded-full font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-md active:scale-98 transition-transform" href="#appointment-booking">
+<span>Book Appointment</span>
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+</a>
+<div class="grid grid-cols-2 gap-2.5">
+<a class="h-11 bg-surface-container-lowest text-primary rounded-full font-label-md text-label-md flex items-center justify-center gap-1.5 shadow-sm active:scale-95 transition-transform" href="tel:+919950055437">
+<span class="material-symbols-outlined text-[18px] text-primary">call</span>
+<span>Call Clinic</span>
+</a>
+<a class="h-11 bg-surface-container-lowest text-primary rounded-full font-label-md text-label-md flex items-center justify-center gap-1.5 shadow-sm active:scale-95 transition-transform" href="#specialized-treatments">
+<span class="material-symbols-outlined text-[18px] text-primary">dentistry</span>
+<span>Explore Care</span>
+</a>
+</div>
+</div>
+<!-- Hero Suite Presentation Card -->
+<div class="relative w-full rounded-xl overflow-hidden shadow-lg bg-surface-container-lowest">
+<div class="relative w-full aspect-[16/10] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Tranquil Scandinavian-inspired dental operatory suite with expansive sunlit glass windows looking out to Jaipur greenery. Ergonomic soft beige patient chair, brushed bronze tapware, warm blonde wood cabinetry, fiddle leaf fig plant in terracotta vessel, ultra-clean clinical calm modernism aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1ZGczzfyiqBeWSjS2Z42dS-Q7j756OMq2Auvz64qXJ8iFRUzyytzsaJGHqWPBBi45TRQhoK2oBvpcsQp8UqSwHfh39l_ouyA-HWGTqhp-WENREYGqd7tzW30yIoMqQsu43fFXh_lbldxnSWfTsKVRHD3X-0l1mgkpaGtUS0ouPVHR_5YRHbQRhGHj9grcghDI0CkkXBkoLEjdk2HWqxpsVyQ_MEhoYYX8fMlm6RyW"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/70 via-primary/10 to-transparent"></div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between">
+<span class="bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-full text-label-sm font-label-sm text-primary flex items-center gap-1.5 shadow-sm">
+<span class="material-symbols-outlined text-[14px] text-on-tertiary-container">spa</span>
+<span>Anxiety-Free Sanctuary Suite</span>
+</span>
+<span class="bg-primary-container text-on-primary text-label-sm font-label-sm px-2.5 py-1 rounded-full">Suite 01</span>
+</div>
+</div>
+<div class="p-3.5 bg-surface-container-lowest flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">air</span>
+<span class="font-body-sm text-body-sm text-on-surface">HEPA Purified • Whisper-Quiet Ambience</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-tertiary-container font-semibold">Active Studio</span>
+</div>
+</div>
+<!-- Quick Trust Badges Grid -->
+<div class="grid grid-cols-2 gap-2.5 pt-1">
+<div class="bg-surface-container-lowest p-3 rounded-lg flex items-center gap-2.5 shadow-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-primary font-bold">Painless Protocol</span>
+<span class="font-body-sm text-body-sm text-secondary truncate">Gentle anesthesia</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg flex items-center gap-2.5 shadow-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[18px]">radiology</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-primary font-bold">Digital Imaging</span>
+<span class="font-body-sm text-body-sm text-secondary truncate">Ultra-low radiation</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg flex items-center gap-2.5 shadow-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[18px]">sanitizer</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-primary font-bold">Multi-tier Clean</span>
+<span class="font-body-sm text-body-sm text-secondary truncate">Class-B autoclave</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded-lg flex items-center gap-2.5 shadow-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[18px]">chair</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-primary font-bold">Calm Ambience</span>
+<span class="font-body-sm text-body-sm text-secondary truncate">Noise cancelling</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Clinic Philosophy / About Section -->
+<section class="px-margin-mobile py-8 bg-surface-container-low flex flex-col gap-5">
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Our Sanctuary Philosophy</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-medium">A Calm Sanctuary for Your Dental Health</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        We replaced cold steel and sterile rush with architectural warmth, acoustic softness, and respectful doctor-patient dialogues.
+      </p>
+</div>
+<!-- Stacked Value Cards -->
+<div class="flex flex-col gap-3">
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm flex flex-col gap-2">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-on-tertiary-container text-[22px]">favorite</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Empathetic Care First</h3>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+          No hurried chairs. Every concern is listened to thoroughly. We take time to discuss options so you feel informed and genuinely relaxed.
+        </p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm flex flex-col gap-2">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-on-tertiary-container text-[22px]">precision_manufacturing</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Cutting-Edge Ergonomics</h3>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+          High-resolution intraoral scanners and memory-foam anatomical loungers protect spine posture and reduce treatment duration.
+        </p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm flex flex-col gap-2">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-on-tertiary-container text-[22px]">visibility</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Transparent Guidance</h3>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+          Clear procedural pathways with no hidden steps. You see your HD digital scan before deciding any intervention.
+        </p>
+</div>
+</div>
+</section>
+<!-- Specialized Care & Treatments -->
+<section class="px-margin-mobile py-8 flex flex-col gap-5" id="specialized-treatments">
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Precision Portfolio</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-medium">Specialized Treatments</h2>
+<p class="font-body-md text-body-md text-secondary">
+        Crafted clinical solutions combining bio-compatible materials with aesthetic balance.
+      </p>
+</div>
+<!-- Treatment Cards Grid -->
+<div class="grid grid-cols-2 gap-3">
+<!-- Treatment 1 -->
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex flex-col justify-between gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[20px]">healing</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="font-headline-sm text-headline-sm text-primary leading-snug">Root Canal (RCT)</h4>
+<p class="font-body-sm text-body-sm text-secondary">Single-sitting rotary endodontics with zero pain protocol.</p>
+</div>
+<span class="font-label-sm text-label-sm text-on-tertiary-container font-semibold inline-flex items-center gap-1">
+          Learn more <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</span>
+</div>
+<!-- Treatment 2 -->
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex flex-col justify-between gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[20px]">auto_awesome</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="font-headline-sm text-headline-sm text-primary leading-snug">Teeth Whitening</h4>
+<p class="font-body-sm text-body-sm text-secondary">Advanced cold-light laser system for rapid shade elevation.</p>
+</div>
+<span class="font-label-sm text-label-sm text-on-tertiary-container font-semibold inline-flex items-center gap-1">
+          Learn more <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</span>
+</div>
+<!-- Treatment 3 -->
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex flex-col justify-between gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[20px]">clean_hands</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="font-headline-sm text-headline-sm text-primary leading-snug">Dental Cleaning</h4>
+<p class="font-body-sm text-body-sm text-secondary">Ultrasonic prophylaxis, tartar clearing, and enamel polish.</p>
+</div>
+<span class="font-label-sm text-label-sm text-on-tertiary-container font-semibold inline-flex items-center gap-1">
+          Learn more <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</span>
+</div>
+<!-- Treatment 4 -->
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex flex-col justify-between gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[20px]">sentiment_very_satisfied</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="font-headline-sm text-headline-sm text-primary leading-snug">Porcelain Veneers</h4>
+<p class="font-body-sm text-body-sm text-secondary">Ultra-thin custom laminates designed for natural radiance.</p>
+</div>
+<span class="font-label-sm text-label-sm text-on-tertiary-container font-semibold inline-flex items-center gap-1">
+          Learn more <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</span>
+</div>
+<!-- Treatment 5 -->
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex flex-col justify-between gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[20px]">crown</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="font-headline-sm text-headline-sm text-primary leading-snug">Crowns &amp; Bridges</h4>
+<p class="font-body-sm text-body-sm text-secondary">Zirconia monolithic restoratives for lifelong chewing force.</p>
+</div>
+<span class="font-label-sm text-label-sm text-on-tertiary-container font-semibold inline-flex items-center gap-1">
+          Learn more <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</span>
+</div>
+<!-- Treatment 6 -->
+<div class="bg-surface-container-lowest p-3.5 rounded-xl shadow-sm flex flex-col justify-between gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[20px]">dentistry</span>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="font-headline-sm text-headline-sm text-primary leading-snug">Surgical Extraction</h4>
+<p class="font-body-sm text-body-sm text-secondary">Atraumatic impaction removals with quick healing protocol.</p>
+</div>
+<span class="font-label-sm text-label-sm text-on-tertiary-container font-semibold inline-flex items-center gap-1">
+          Learn more <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</span>
+</div>
+</div>
+<!-- Highlighted Comprehensive Smile Makeover Bento Card -->
+<div class="bg-primary text-on-primary rounded-xl p-5 shadow-lg flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="bg-primary-container text-on-primary px-3 py-1 rounded-full font-label-sm text-label-sm">Signature Suite</span>
+<span class="material-symbols-outlined text-on-tertiary-container text-[24px]">arrow_back_ios_new</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<h3 class="font-headline-md text-headline-md text-on-primary font-medium">Comprehensive Smile Makeover</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim">
+          Full aesthetic smile architecture: alignment harmonization, digital shade matching, gum contouring, and facial proportion balancing.
+        </p>
+</div>
+<div class="grid grid-cols-2 gap-2 bg-primary-container/60 p-3 rounded-lg text-body-sm font-body-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-on-tertiary-container text-[16px]">check_circle</span>
+<span>3D Digital Mockup</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-on-tertiary-container text-[16px]">check_circle</span>
+<span>Custom Mock Fitting</span>
+</div>
+</div>
+<a class="w-full h-11 bg-surface-container-lowest text-primary rounded-full font-label-md text-label-md flex items-center justify-center gap-2 active:scale-95 transition-transform" href="#appointment-booking">
+<span>Schedule Smile Assessment</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</section>
+<!-- Meet Your Dentist: Dr. Soniya Prajapat -->
+<section class="px-margin-mobile py-8 bg-surface-container-low flex flex-col gap-5">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Lead Dental Surgeon</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-medium">Meet Dr. Soniya Prajapat</h2>
+<p class="font-body-sm text-body-sm text-secondary">BDS, Dental Aesthetic &amp; Endodontic Practitioner</p>
+</div>
+<!-- Doctor Profile Card -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-md flex flex-col">
+<div class="relative w-full aspect-[4/5] overflow-hidden bg-secondary-container">
+<img alt="Dr. Soniya Prajapat" class="w-full h-full object-cover object-top" src="https://lh3.googleusercontent.com/aida/ALJJyrAbY_XYLk4PDA-2EtFNN3wRZO0Njvc19ojtfeMZH4C1f9ipwqHjMvih7TLRsPWgSIMwEGJxph-ATQFBLVzi2LrFPpbhcpKuuAY_rxu1fDUYdnNwJ-vj0_gPPCxJeNYQ794sik6XdH927t2ifCmAVC34QH8p9kYRpMZ18XNisUByJKXgybCZlNkYcGSC7Wy1UbpR_sR00IkWXBbb2Pa2Gu9rLb01UgKKbsHS_SQSKy6Z"/>
+<div class="absolute top-3 right-3 bg-surface-container-lowest/95 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1.5 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-on-tertiary-container"></span>
+<span class="font-label-sm text-label-sm text-primary font-bold">Verified Practitioner</span>
+</div>
+<div class="absolute bottom-3 left-3 bg-primary/80 backdrop-blur-md px-3 py-1.5 rounded-full text-on-primary font-label-sm text-label-sm">
+          Jaipur Dental Council Registered
+        </div>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<blockquote class="font-editorial-italic text-editorial-italic text-primary border-none p-0">
+          “Dental care is an intimate health partnership. When patients are heard and respected, anxiety naturally gives way to trust.”
+        </blockquote>
+<div class="flex flex-col gap-2 pt-1">
+<div class="flex items-center gap-2 text-body-sm font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">verified_user</span>
+<span>Strict Class-B Multi-Tier Sterilization Protocol</span>
+</div>
+<div class="flex items-center gap-2 text-body-sm font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">hourglass_top</span>
+<span>Unhurried, dedicated one-on-one appointments</span>
+</div>
+<div class="flex items-center gap-2 text-body-sm font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">handshake</span>
+<span>Ethical guidance with patient-first treatment integrity</span>
+</div>
+</div>
+<a class="mt-2 w-full h-11 bg-primary text-on-primary rounded-full font-label-md text-label-md flex items-center justify-center gap-2 active:scale-95 transition-transform shadow-sm" href="#appointment-booking">
+<span class="material-symbols-outlined text-[18px]">event</span>
+<span>Schedule with Dr. Soniya</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Why Choose The Dental Home (4 Blocks) -->
+<section class="px-margin-mobile py-8 flex flex-col gap-5">
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Clinical Superiority</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-medium">Why Choose The Dental Home</h2>
+<p class="font-body-md text-body-md text-secondary">We benchmark our studio against top international health standards.</p>
+</div>
+<div class="grid grid-cols-1 gap-3">
+<!-- Feature 1 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm flex items-start gap-3.5">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[22px]">health_and_safety</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h4 class="font-headline-sm text-headline-sm text-primary">Advanced Sterilization</h4>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">
+            Pouch-sealed, autoclaved tools unsealed right before your eyes. Zero cross-contamination guarantee.
+          </p>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm flex items-start gap-3.5">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[22px]">weekend</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h4 class="font-headline-sm text-headline-sm text-primary">Patient-Centric Comfort</h4>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">
+            Noise-cancelling headphones, calming ambient lighting, and gentle topical numbing gel for comfort.
+          </p>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm flex items-start gap-3.5">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[22px]">monitor_heart</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h4 class="font-headline-sm text-headline-sm text-primary">Precise Diagnostics</h4>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">
+            Intraoral digital video wands and RVG imaging give you micro-level visual insight into your tooth anatomy.
+          </p>
+</div>
+</div>
+<!-- Feature 4 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm flex items-start gap-3.5">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[22px]">receipt_long</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h4 class="font-headline-sm text-headline-sm text-primary">Ethical &amp; Transparent Pricing</h4>
+<p class="font-body-sm text-body-sm text-secondary mt-0.5">
+            Itemized breakdown before every procedure. No surprise costs or unnecessary recommended treatments.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Verified Patient Feedback -->
+<section class="px-margin-mobile py-8 bg-surface-container-low flex flex-col gap-5">
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Community Voices</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-medium">Verified Patient Feedback</h2>
+<p class="font-body-sm text-body-sm text-secondary">What Jaipur residents say about their clinic visits.</p>
+</div>
+<!-- Review Cards Stack -->
+<div class="flex flex-col gap-3">
+<!-- Review 1 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1 text-on-tertiary-container">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Shyam Nagar Resident</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+          “I had extreme dental anxiety due to past experiences. Dr. Soniya was astonishingly patient, explaining each micro-step. My root canal was completely painless!”
+        </p>
+<div class="flex items-center gap-2 pt-1">
+<div class="w-6 h-6 rounded-full bg-secondary-container flex items-center justify-center text-primary font-label-sm text-label-sm font-bold">P</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Pooja M.</span>
+<span class="text-secondary font-body-sm text-body-sm">• RCT &amp; Crown</span>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1 text-on-tertiary-container">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Vivek Vihar Resident</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+          “The studio feels like a luxury hotel lounge rather than a dentist’s chamber. Spotless hygiene, warm aesthetics, and honest pricing with zero upsell.”
+        </p>
+<div class="flex items-center gap-2 pt-1">
+<div class="w-6 h-6 rounded-full bg-secondary-container flex items-center justify-center text-primary font-label-sm text-label-sm font-bold">R</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Rajesh S.</span>
+<span class="text-secondary font-body-sm text-body-sm">• Deep Cleaning</span>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1 text-on-tertiary-container">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">Jaipur Resident</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+          “Got my veneers done here before my brother’s wedding. The natural translucency and attention to detail blew me away. Highly recommend Dr. Soniya!”
+        </p>
+<div class="flex items-center gap-2 pt-1">
+<div class="w-6 h-6 rounded-full bg-secondary-container flex items-center justify-center text-primary font-label-sm text-label-sm font-bold">A</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Ananya K.</span>
+<span class="text-secondary font-body-sm text-body-sm">• Cosmetic Veneers</span>
+</div>
+</div>
+</div>
+<p class="font-label-sm text-label-sm text-secondary text-center px-4">
+      * Ethical disclaimer: Reviews reflect individual experiences from registered clinic patients in Jaipur. Results may vary by clinical condition.
+    </p>
+</section>
+<!-- Mobile Appointment Booking Form -->
+<section class="px-margin-mobile py-8 flex flex-col gap-5" id="appointment-booking">
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Direct Reservation</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-medium">Book Your Consultation</h2>
+<p class="font-body-md text-body-md text-secondary">
+        Select your preferred schedule below. Our clinic coordinator will confirm your slot within 30 minutes.
+      </p>
+</div>
+<!-- Booking Card -->
+<div class="bg-surface-container-lowest p-5 rounded-xl shadow-md flex flex-col gap-4">
+<form class="flex flex-col gap-3.5" id="appointment-form" onsubmit="event.preventDefault(); document.getElementById('booking-success').classList.remove('hidden');">
+<!-- Full Name -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary font-semibold" for="full-name">Full Name *</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-3 text-[18px] text-secondary">person</span>
+<input class="w-full h-11 pl-10 pr-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest shadow-inner" id="full-name" placeholder="e.g. Suman Sharma" required="" type="text"/>
+</div>
+</div>
+<!-- Contact Phone -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary font-semibold" for="contact-phone">Phone Number (+91) *</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-3 text-[18px] text-secondary">call</span>
+<input class="w-full h-11 pl-10 pr-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest shadow-inner" id="contact-phone" placeholder="98765 43210" required="" type="tel"/>
+</div>
+</div>
+<!-- Preferred Date & Slot -->
+<div class="grid grid-cols-2 gap-2.5">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary font-semibold" for="appointment-date">Preferred Date *</label>
+<input class="w-full h-11 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest shadow-inner" id="appointment-date" required="" type="date"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary font-semibold" for="preferred-slot">Time Slot *</label>
+<select class="w-full h-11 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest shadow-inner" id="preferred-slot" required="">
+<option value="Morning">Morning (10 AM - 1 PM)</option>
+<option value="Afternoon">Afternoon (1 PM - 4 PM)</option>
+<option selected="" value="Evening">Evening (4 PM - 8 PM)</option>
+</select>
+</div>
+</div>
+<!-- Service Needed Dropdown -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary font-semibold" for="service-needed">Service Needed *</label>
+<div class="relative">
+<select class="w-full h-11 px-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest shadow-inner" id="service-needed" required="">
+<option value="consultation">Initial General Consultation</option>
+<option value="root-canal">Root Canal Therapy (RCT)</option>
+<option value="whitening">Teeth Whitening</option>
+<option value="cleaning">Comprehensive Cleaning / Scaling</option>
+<option value="veneers">Veneers &amp; Smile Makeover</option>
+<option value="crowns">Crowns &amp; Bridges</option>
+<option value="extraction">Tooth Extraction / Pain Relief</option>
+</select>
+</div>
+</div>
+<!-- Message/Symptoms note -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary font-semibold" for="symptoms-notes">Symptoms or Special Requests (Optional)</label>
+<textarea class="w-full p-3 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest shadow-inner resize-none" id="symptoms-notes" placeholder="Briefly describe tooth sensitivity, previous work, or anxiety preferences..." rows="3"></textarea>
+</div>
+<!-- Submit Button -->
+<button class="mt-2 w-full h-12 bg-primary text-on-primary rounded-full font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-md active:scale-98 transition-transform" type="submit">
+<span>Confirm Appointment Request</span>
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+</button>
+</form>
+<!-- Confirmation Notice -->
+<div class="hidden bg-surface-container-high text-primary p-3 rounded-lg flex items-center gap-2 font-body-sm text-body-sm" id="booking-success">
+<span class="material-symbols-outlined text-[20px] text-on-tertiary-container">done_all</span>
+<span>Thank you! Your request is received. Dr. Soniya’s desk will call/WhatsApp you shortly.</span>
+</div>
+</div>
+</section>
+<!-- Location & Clinic Details -->
+<section class="px-margin-mobile py-8 bg-surface-container-low flex flex-col gap-5">
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Visit Our Studio</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-medium">Location &amp; Clinic Hours</h2>
+<p class="font-body-md text-body-md text-secondary">Located in the tranquil center of Shyam Nagar, easily accessible across Jaipur.</p>
+</div>
+<!-- Map Preview Card -->
+<div class="rounded-xl overflow-hidden shadow-sm bg-surface-container-lowest">
+<div class="w-full h-48 bg-cover bg-center" data-location="659, New Sanganer Road, Vivek Vihar, Shyam Nagar, Jaipur, Rajasthan 302019" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBgMVqFs56oQOWRR7aU4-aqqXq-hcf0hbobO0eC05e4SlzVmwHm8LTW1sZhwjowYCW2a9XIh5nN66-KNEmcHIEvbSNJKozV7lyR8Pt55_ZYX7V5iasGvkg4EFZsETZODrJ-mIFkZqHrPyTGU_7U5u5sxJzK5cvH5k7dTbFzPA1RDgFSjulP37hwqenv0Nit3WsY1gp2j_5YZQm4vpAEJW-X8y8Lv7Xc0YfvS1N1YdIw')"></div>
+<div class="p-4 flex flex-col gap-3">
+<div class="flex items-start gap-2.5">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-primary text-[18px]">location_on</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-primary font-bold">The Dental Home by Dr. Soniya</span>
+<span class="font-body-sm text-body-sm text-secondary">659, New Sanganer Road, Vivek Vihar, Shyam Nagar, Jaipur, Rajasthan 302019</span>
+</div>
+</div>
+<div class="flex items-start gap-2.5">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-primary text-[18px]">schedule</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary font-bold">Hours of Operation</span>
+<span class="font-body-sm text-body-sm text-secondary">Monday – Saturday: 9:30 AM – 8:00 PM</span>
+<span class="font-body-sm text-body-sm text-secondary">Sunday: 10:00 AM – 2:00 PM</span>
+</div>
+</div>
+<div class="pt-2 flex flex-col gap-2">
+<a class="w-full h-11 bg-primary text-on-primary rounded-full font-label-md text-label-md flex items-center justify-center gap-2 active:scale-95 transition-transform shadow-sm" href="https://wa.me/919950055437">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>Direct WhatsApp Consultation</span>
+</a>
+<a class="w-full h-11 bg-surface-container-lowest text-primary rounded-full font-label-md text-label-md flex items-center justify-center gap-1.5 active:scale-95 transition-transform shadow-sm" href="https://maps.google.com">
+<span class="material-symbols-outlined text-[18px]">directions</span>
+<span>Open in Google Maps</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Persistent Mobile Bottom Quick Action Pill Bar -->
+<aside aria-label="Quick Actions" class="sticky bottom-20 z-40 px-margin-mobile pointer-events-none mt-2">
+<div class="w-full max-w-sm mx-auto bg-surface-container-lowest/95 backdrop-blur-xl shadow-2xl rounded-full p-1.5 flex items-center justify-between pointer-events-auto">
+<a class="flex-1 h-11 rounded-full bg-secondary-container text-primary flex items-center justify-center gap-1.5 font-label-md text-label-md active:scale-95 transition-transform" href="tel:+919950055437">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>Quick Call</span>
+</a>
+<div class="w-2"></div>
+<a class="flex-1 h-11 rounded-full bg-primary text-on-primary flex items-center justify-center gap-1.5 font-label-md text-label-md active:scale-95 transition-transform shadow-md" href="#appointment-booking">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+<span>Book Visit</span>
+</a>
+</div>
+</aside>
+</div><footer class="w-full bg-secondary-container/40 pt-space-xl pb-32 px-margin-mobile flex flex-col gap-space-md mt-space-xl"><div class="flex flex-col gap-space-xs"><span class="font-headline-md text-headline-md text-primary font-medium">The Dental Home</span><p class="font-editorial-italic text-editorial-italic text-secondary">By Dr. Soniya</p><p class="font-body-sm text-body-sm text-on-surface-variant max-w-xs mt-1">Boutique dental studio offering tranquil clinical modernism &amp; surgical excellence in Jaipur.</p></div><div class="flex flex-col gap-space-xs text-on-surface-variant font-body-sm text-body-sm"><div class="flex items-start gap-2"><span class="material-symbols-outlined text-primary text-[18px] mt-0.5">location_on</span><span>Shyam Nagar, Janpath, Jaipur, Rajasthan 302019</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">schedule</span><span>Mon - Sat: 10:00 AM – 8:00 PM | Sun by Appt</span></div><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[18px]">call</span><a class="text-primary font-medium" href="tel:+919950055437">+91 99500 55437</a></div></div><div class="pt-space-sm"><p class="font-label-sm text-label-sm text-secondary">© 2024 The Dental Home by Dr. Soniya. All rights reserved.</p></div></footer></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(15,37,55,0.06)]" data-active-classes="text-primary font-bold"><div class="h-16 px-margin-mobile flex items-center justify-around"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] transition-colors text-primary font-bold" data-path="home" href="#"><span class="material-symbols-outlined text-[22px]">home</span><span class="font-label-sm text-label-sm mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="treatments" href="#"><span class="material-symbols-outlined text-[22px]">medical_services</span><span class="font-label-sm text-label-sm mt-0.5">Treatments</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="smile-gallery" href="#"><span class="material-symbols-outlined text-[22px]">auto_awesome</span><span class="font-label-sm text-label-sm mt-0.5">Smiles</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="book-consultation" href="#"><span class="material-symbols-outlined text-[22px]">calendar_month</span><span class="font-label-sm text-label-sm mt-0.5">Book</span></a></div></nav></body></html>

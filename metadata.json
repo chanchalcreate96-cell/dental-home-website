@@ -1,0 +1,6 @@
+{
+  "name": "THE DENTAL HOME By DR. SONIYA",
+  "description": "Gentle, state-of-the-art dental care by Dr. Soniya Prajapat in Shyam Nagar, Jaipur. Book consultations for root canals, teeth whitening, veneers, crowns, and smile makeovers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

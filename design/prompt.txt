@@ -1,0 +1,13 @@
+Build this multi-screen app with the following navigation flow.
+
+## Prototype Navigation Spec
+
+### Screens
+1. THE DENTAL HOME By DR. SONIYA - Premium Dental Clinic — Initial Screen
+2. THE DENTAL HOME By DR. SONIYA - Mobile
+3. THE DENTAL HOME By DR. SONIYA - Mobile Website
+
+### Navigation Flow
+No navigation links defined.
+
+Make sure the screen are connected as defined in the navigation flow.
